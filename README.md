@@ -2,6 +2,10 @@
 
 A customizable, mechanical-style flip clock application built with Flutter. Transform any device into a beautiful, functional timepiece with extensive customization options and a premium user experience.
 
+![Flippin Klock screenshot one](screenshot-1.png) 
+
+![Flipping Klock screenshot two](screenshot-2.png) 
+
 ## 🎯 Core Features
 
 ### Time Display
